@@ -3,9 +3,6 @@ store = {
 
 //1ST FEATURE(FULL CRUD)
   session: {},
-  shoppingCart: {
-    data:
-  }
   plants: {
     allPlants: {
       [plantId]: {
