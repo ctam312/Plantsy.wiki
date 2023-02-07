@@ -1,5 +1,7 @@
 ```js
 store = {
+
+//1ST FEATURE(FULL CRUD)
   session: {},
   shoppingCart: {
     data:
@@ -18,6 +20,8 @@ store = {
       },
     },
   },
+
+//2ND FEATURE(FULL CRUD)
   reviews: {
     plant: {
       [reviewId]: {
@@ -41,4 +45,13 @@ store = {
       },
     },
   },
+
+//3RD FEATURE (ADD/DELETE)
+  shoppingCart: {
+    data:
+  }
+
+//4TH FEATURE (CREATE/READ)
+??
+
 ```
