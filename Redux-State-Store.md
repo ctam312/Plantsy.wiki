@@ -43,12 +43,29 @@ store = {
     },
   },
 
-//3RD FEATURE (ADD/DELETE)
+  // 3RD FEATURE (CART)
   shoppingCart: {
-    data:
-  }
+    data: {
+      [cartItemId]: {
+        quantity,
+        sessionId,
+        Plant: {
+          plantData,
+        },
+      },
+      optionalOrderedList: [],
+    },
+  },
 
-//4TH FEATURE (CREATE/READ)
-??
+  // 4TH FEATURE (SEARCH)
+  search: {
+    results: {
+      [plantId]: {
+        plantData,
+      },
+    },
+    optionalOrderedList: [],
+  },
+
 
 ```
