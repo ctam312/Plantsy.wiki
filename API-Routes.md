@@ -7,19 +7,19 @@ This web app uses the following API routes to dynamically update the page to cre
 ### Create Product
 
 * As a logged in user, I want to be able to post new Product Listing.
-  * `POST /api/products`
+  * `POST /api/plants`
 
 ### Viewing Product
 
 * As a logged in or logged out user, I want to be able to view a selection of the most recent Plants.
   * `GET /api/products`
 * As a logged in or logged out user, I want to be able to view a Plant.
-  * `GET /api/products/:productId`
+  * `GET /api/plants/:plantId`
 
 ### Updating Product
 
 * As a logged in user, I want to be able to edit my Plant Product by clicking an Edit button.
-  * `PUT /api/products/:productId`
+  * `PUT /api/plants/:plantId`
 
 ### Deleting Product
 
@@ -31,12 +31,12 @@ This web app uses the following API routes to dynamically update the page to cre
 ### Create Comments/Reviews
 
 * As a logged in user, I want to be able to post new comments and reviews on a product listing.
-  * `POST /api/products/:productId/reviews`
+  * `POST /api/plants/:plantId/reviews`
 
 ### View Comments/Reviews
 
 * As a logged in or logged out user, I want to be able to view a selection of the most recent Plants and its associated Comments/Reviews.
-  * `GET /api/products/:productId/reviews`
+  * `GET /api/plants/:plantId/reviews`
 
 ### Updating Comment/Review
 
@@ -58,7 +58,7 @@ This web app uses the following API routes to dynamically update the page to cre
 ### Delete Product
 
 * When I’m on the ‘/cart’ page:
-  * `DELETE /api/cart/:productId`
+  * `DELETE /api/cart/:plantId`
 
 ## Search (partial CRUD)
 
@@ -70,5 +70,5 @@ This web app uses the following API routes to dynamically update the page to cre
 ### View Search Query
 
 * As a logged in or logged out user, I want to be able to view plants and its associated price, and/or amount of comments/reviews.
-  * `GET /api/products?q=<query>&sort=<sort>`
+  * `GET /api/plants?q=<query>&sort=<sort>`
 
