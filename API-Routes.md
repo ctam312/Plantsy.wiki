@@ -65,7 +65,7 @@ This web app uses the following API routes to dynamically update the page to cre
 ### Create Search Query
 
 * As a logged in user, I want to be able to search for plants
-  * `GET /api/products?q=<query>`
+  * `GET /api/plants?q=<query>`
 
 ### View Search Query
 
