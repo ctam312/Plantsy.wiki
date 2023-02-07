@@ -3,7 +3,7 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ## Products
 * A logged in user may create a new Product Listing by submitting a form.
-** POST /api/products
+  * POST /api/products
 
 A logged in or logged out user may view a selection of the most recent Products.
 
