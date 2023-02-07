@@ -27,7 +27,6 @@ store = {
         },
         ReviewImages: [imagesData],
       },
-      optionalOrderedList: [],
     },
     user: { // might not need user data
       [reviewId]: {
@@ -36,7 +35,7 @@ store = {
           userData,
         },
         Plant: {
-          spotData,
+          plantData,
         },
         ReviewImages: [imagesData],
       },
