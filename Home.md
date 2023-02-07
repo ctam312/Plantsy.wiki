@@ -3,3 +3,5 @@
 ## [User Stories](https://github.com/ctam312/Plantsy/wiki/User-Stories)
 
 ## [API Routes](https://github.com/ctam312/Plantsy/wiki/API-Routes)
+
+## [Frontend Routes](https://github.com/ctam312/Plantsy/wiki/Frontend-Routes)
