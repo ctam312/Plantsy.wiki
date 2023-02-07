@@ -115,12 +115,12 @@
     * I can enter keywords into a search bar
     * I can see a message error if no results are found from search query
 
-### View Comments/Reviews
+### View Search Query
 
 * As a logged in _or_ logged out user, I want to be able to view plants and its associated price, 
 and/or amount of comments/reviews.
   * When I'm on the `/plants` page:
-    * I can view the content of the plant listing, as well as the associated comments and/or reviews
+    * I can see a list of relevant results, including product name
     * I can sort results by price or name
     * I can click on results to view plant listing details
 
