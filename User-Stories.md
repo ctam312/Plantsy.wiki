@@ -98,17 +98,14 @@
 
 ## Shopping Cart (partial CRUD)
 
-### Create Comments/Reviews
-* As a logged in user, I want to be able to post new comments and reviews on a product listing.
-  * When I'm on the `/plants/:plantId` page:
-    * I can write and submit a new comments and/or review.
-    * URL: /plants/:plantId/review
+### Add to Cart
+* As any user, I want to be able to add the plant to my shopping cart when I am visiting any plant detail page, after adding a plant it will redirect me to the cart page
 
-### View Comments/Reviews
+### Delete Product
 
-* As a logged in _or_ logged out user, I want to be able to view a selection of the most recent Plants and its associated Comments/Reviews.
-  * When I'm on the `/plants/:plantId/reviews` page:
-    *I can view the content of the plant listing, as well as the associated comments and/or reviews
+* When I’m on the ‘/cart’ page:
+  * I can edit the quantity of plants in my cart (add/delete)
+  * Total pricing/quantity will update dynamically 
 
 ## Search (partial CRUD)
 
