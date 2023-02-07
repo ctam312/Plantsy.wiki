@@ -1,3 +1,4 @@
+```js
 store = {
   session: {},
   shoppingCart: {
@@ -41,3 +42,4 @@ store = {
       },
     },
   },
+```
