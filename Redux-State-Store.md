@@ -43,7 +43,7 @@ store = {
     },
   },
 
-  // 3RD FEATURE (CART)
+  // 3RD FEATURE (ADD/DELETE)
   shoppingCart: {
     data: {
       [cartItemId]: {
