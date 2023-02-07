@@ -1,1 +1,0 @@
-[Frontend Routes](https://github.com/ctam312/Plantsy/wiki/Frontend-Routes)
