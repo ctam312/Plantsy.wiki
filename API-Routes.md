@@ -1,46 +1,74 @@
 # API-Routes
+
 This web app uses the following API routes to dynamically update the page to create a single-page-app-like feel for the user for specific features.
 
-## Products
-* A logged in user may create a new Product Listing by submitting a form.
-  * POST /api/products
+## Product Listing (full CRUD)
 
-A logged in or logged out user may view a selection of the most recent Products.
+### Create Product
 
-GET /api/products
-A logged in user may view a specific Product by visiting /plants/:plantId
+* As a logged in user, I want to be able to post new Product Listing.
+  * `POST /api/products`
 
-GET /api/products/:plantId
-A logged in user may edit their own Product Listing by submitting a form.
+### Viewing Product
 
-PATCH /api/products/:plantId
-A logged in user may delete their own Product Listing.
+* As a logged in or logged out user, I want to be able to view a selection of the most recent Plants.
+  * `GET /api/products`
+* As a logged in or logged out user, I want to be able to view a Plant.
+  * `GET /api/products/:productId`
 
-DELETE /api/products/:plantId
-Reviews
-A logged in user may create a new Review by submitting a form.
+### Updating Product
 
-POST /api/products/:plantId/reviews
-A logged in or logged out user may view a selection of the most recent Reviews associated with a specific Product.
+* As a logged in user, I want to be able to edit my Plant Product by clicking an Edit button.
+  * `PUT /api/products/:productId`
 
-GET /api/products/:plantId/reviews
-A logged in user may edit their own Review by submitting a form.
+### Deleting Product
 
-PATCH /api/reviews/:reviewId
-A logged in user may delete their own Review.
+* As a logged in user, I want to be able to delete my Plant Product by clicking a Delete button associated with the Plant.
+  * `DELETE /api/products/:productId`
 
-DELETE /api/reviews/:reviewId
-Cart
-A user may add a Product to their shopping cart by clicking a button on the Product detail page.
+## Comments/Reviews (full CRUD)
 
-POST /api/cart
-A user may edit the quantity of Products in their cart by adding or deleting Products. The total pricing and quantity will dynamically update.
+### Create Comments/Reviews
 
-PATCH /api/cart
-Search
-A user may search for Products by entering keywords into a search bar on the Products page.
+* As a logged in user, I want to be able to post new comments and reviews on a product listing.
+  * `POST /api/products/:productId/reviews`
 
-GET /api/products?search=keywords
-A user may view a list of relevant search results, including product name and may sort results by price or name.
+### View Comments/Reviews
 
-GET /api/products?sort=price/name
+* As a logged in or logged out user, I want to be able to view a selection of the most recent Plants and its associated Comments/Reviews.
+  * `GET /api/products/:productId/reviews`
+
+### Updating Comment/Review
+
+* As a logged in user, I want to be able to edit my comments/reviews by clicking an Edit button.
+  * `PUT /api/reviews/:reviewId`
+
+### Deleting Comment/Review
+
+* As a logged in user, I want to be able to delete my comment/reviews by clicking a Delete button associated with the Plant.
+  * `DELETE /api/reviews/:reviewId`
+
+## Shopping Cart (partial CRUD)
+
+### Add to Cart
+
+* As any user, I want to be able to add the plant to my shopping cart when I am visiting any plant detail page, after adding a plant it will redirect me to the cart page
+  * `POST /api/cart`
+
+### Delete Product
+
+* When I’m on the ‘/cart’ page:
+  * `DELETE /api/cart/:productId`
+
+## Search (partial CRUD)
+
+### Create Search Query
+
+* As a logged in user, I want to be able to search for plants
+  * `GET /api/products?q=<query>`
+
+### View Search Query
+
+* As a logged in or logged out user, I want to be able to view plants and its associated price, and/or amount of comments/reviews.
+  * `GET /api/products?q=<query>&sort=<sort>`
+
