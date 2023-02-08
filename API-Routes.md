@@ -12,7 +12,7 @@ This web app uses the following API routes to dynamically update the page to cre
 ### Viewing Product
 
 * As a logged in or logged out user, I want to be able to view a selection of the most recent Plants.
-  * `GET /api/products`
+  * `GET /api/plants`
 * As a logged in or logged out user, I want to be able to view a Plant.
   * `GET /api/plants/:plantId`
 
@@ -24,7 +24,7 @@ This web app uses the following API routes to dynamically update the page to cre
 ### Deleting Product
 
 * As a logged in user, I want to be able to delete my Plant Product by clicking a Delete button associated with the Plant.
-  * `DELETE /api/products/:productId`
+  * `DELETE /api/plants/:plantId`
 
 ## Comments/Reviews (full CRUD)
 
