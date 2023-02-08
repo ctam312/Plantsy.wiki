@@ -26,6 +26,7 @@ Plansty, a Etsy clone, is a website for users to share plants or plant related p
 
 * Logged in users can add to their cart.
 * Logged in users can remove from their cart.
+* All users can add and remove from their cart.
 
 ## 5. Plantsy Search
 
