@@ -1,5 +1,7 @@
 # Welcome to the Plantsy wiki!
 
+Below you can click the links to view their relative information:
+
 ## [User Stories](https://github.com/ctam312/Plantsy/wiki/User-Stories)
 
 ## [API Routes](https://github.com/ctam312/Plantsy/wiki/API-Routes)
